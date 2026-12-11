@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pearl Stays Uganda - My Bookings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="bookings">
+
+  <header class="site-header">
+    <div class="logo">🏨 Pearl Stays Uganda</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="book.html">Book a Room</a></li>
+        <li><a href="bookings.html" class="active">My Bookings</a></li>
+        <li><a href="gallery.html">Tourist Sites</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>My Bookings</h2>
+      <p id="stats" class="stats"></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Reference</th>
+              <th>Guest</th>
+              <th>Hotel</th>
+              <th>Room</th>
+              <th>Dates</th>
+              <th>Nights</th>
+              <th>Total</th>
+              <th>Payment</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="bookingsBody"></tbody>
+        </table>
+      </div>
+
+      <p id="emptyMsg" class="hidden">You have no bookings yet. <a href="book.html">Book a room now</a>.</p>
+
+      <button id="clearAll" class="btn danger">Clear all bookings</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pearl Stays Uganda. All rights reserved.</p>
+    <P>reg no: 2025-B201-11421 NAME: ATALA PASKA</P>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

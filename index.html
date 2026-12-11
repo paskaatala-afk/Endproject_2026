@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pearl Stays Uganda - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <header class="site-header">
+    <div class="logo">🏨 Pearl Stays Uganda</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="book.html">Book a Room</a></li>
+        <li><a href="bookings.html">My Bookings</a></li>
+        <li><a href="gallery.html">Tourist Sites</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Discover Uganda, Sleep in Comfort</h1>
+    <p>Find and book hotels across the Pearl of Africa, from Kampala to the foothills of the Rwenzoris.</p>
+    <a class="btn" href="#rooms">View Rooms</a>
+  </section>
+
+  <main>
+    <section id="rooms" class="card">
+      <h2>Available Rooms</h2>
+
+      <div class="filters">
+        <input type="search" id="searchInput" placeholder="Search hotel or room type...">
+        <select id="locationFilter">
+          <option value="all">All locations</option>
+        </select>
+        <select id="sortSelect">
+          <option value="none">Sort by</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Hotel</th>
+              <th>Location</th>
+              <th>Room</th>
+              <th>Capacity</th>
+              <th>Price / night</th>
+              <th>Amenities</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="roomsBody"></tbody>
+        </table>
+      </div>
+      <p id="noResults" class="hidden">No rooms match your search.</p>
+    </section>
+
+    <section class="card">
+      <h2>Popular Destinations</h2>
+      <div class="grid">
+        <article class="tile">
+          <h3>Murchison Falls</h3>
+          <p>Take a boat trip to the base of the falls on the River Nile.</p>
+        </article>
+        <article class="tile">
+          <h3>Bwindi Impenetrable Forest</h3>
+          <p>Track mountain gorillas in south-western Uganda.</p>
+        </article>
+        <article class="tile">
+          <h3>Source of the Nile</h3>
+          <p>Visit the river's source in Jinja and try white-water rafting.</p>
+        </article>
+        <article class="tile">
+          <h3>Queen Elizabeth National Park</h3>
+          <p>See tree-climbing lions and take a boat ride on the Kazinga Channel.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pearl Stays Uganda. All rights reserved.</p>
+    <P>reg no: 2025-B201-11421 NAME: ATALA PASKA</P>
+  </footer>
+
+  <script src="script.js">
+
+  </script>
+</body>
+</html>

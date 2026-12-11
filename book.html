@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pearl Stays Uganda - Book a Room</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="book">
+
+  <header class="site-header">
+    <div class="logo">🏨 Pearl Stays Uganda</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="book.html" class="active">Book a Room</a></li>
+        <li><a href="bookings.html">My Bookings</a></li>
+        <li><a href="gallery.html">Tourist Sites</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="card narrow">
+    <h2>Book Your Stay</h2>
+
+    <form id="bookingForm" novalidate>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" placeholder="e.g. Namukasa Grace">
+          <small class="error" id="fullNameError"></small>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone (MTN or Airtel)</label>
+          <input type="tel" id="phone" placeholder="e.g. 0772 123 456">
+          <small class="error" id="phoneError"></small>
+        </div>
+
+        <div class="field full">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field full">
+          <label for="room">Room</label>
+          <select id="room">
+            <option value="">-- Choose a room --</option>
+          </select>
+          <small class="error" id="roomError"></small>
+        </div>
+
+        <div class="field">
+          <label for="checkIn">Check-in</label>
+          <input type="date" id="checkIn">
+          <small class="error" id="checkInError"></small>
+        </div>
+
+        <div class="field">
+          <label for="checkOut">Check-out</label>
+          <input type="date" id="checkOut">
+          <small class="error" id="checkOutError"></small>
+        </div>
+
+        <div class="field">
+          <label for="guests">Number of guests</label>
+          <input type="number" id="guests" min="1" max="6" value="1">
+          <small class="error" id="guestsError"></small>
+        </div>
+
+        <div class="field">
+          <label for="payment">Payment method</label>
+          <select id="payment">
+            <option>MTN Mobile Money</option>
+            <option>Airtel Money</option>
+            <option>Card</option>
+            <option>Pay at Hotel</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="summary" class="summary">
+        Select a room and dates to see your total.
+      </div>
+
+      <button type="submit" class="btn full-width">Confirm Booking</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pearl Stays Uganda. All rights reserved.</p>
+    <p>reg no: 2025-B201-11421 NAME: ATALA PASKA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
